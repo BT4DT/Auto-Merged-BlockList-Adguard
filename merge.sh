@@ -241,6 +241,7 @@ cat <<EOF > whitelist.txt
 @@||r20.rs6.net^$important
 @@||wildberries.ru^$important
 @@||wondershare.cc^$important
+@@||tiktok.com^$important
 EOF
 
 # ===== final =====

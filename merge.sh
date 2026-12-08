@@ -240,6 +240,7 @@ cat <<EOF > whitelist.txt
 @@||4ss9hgeab.cc.rs6.net^$important
 @@||r20.rs6.net^$important
 @@||wildberries.ru^$important
+@@||myprofitkeeper.com^$important
 @@||bancosantander.es^$important
 @@||wondershare.cc^$important
 @@||tiktok.com^$important

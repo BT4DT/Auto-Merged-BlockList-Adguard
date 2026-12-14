@@ -244,6 +244,7 @@ cat <<EOF > whitelist.txt
 @@||bancosantander.es^$important
 @@||wondershare.cc^$important
 @@||tiktok.com^$important
+@@||linktr.ee^$important
 EOF
 
 # ===== final =====

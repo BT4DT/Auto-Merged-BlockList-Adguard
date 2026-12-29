@@ -245,6 +245,7 @@ cat <<EOF > whitelist.txt
 @@||wondershare.cc^$important
 @@||tiktok.com^$important
 @@||linktr.ee^$important
+@@||duckdns.org^$important
 EOF
 
 # ===== final =====
